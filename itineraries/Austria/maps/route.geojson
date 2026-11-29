@@ -1,0 +1,642 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "01-wachau",
+        "name": "Wachau: Melk – Dürnstein – Krems",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            15.3331,
+            48.2281
+          ],
+          [
+            15.5011,
+            48.3897
+          ],
+          [
+            15.5168,
+            48.3957
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "02-carnuntum-donau-auen",
+        "name": "Carnuntum and Danube floodplains",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.8572,
+            48.1128
+          ],
+          [
+            16.73,
+            48.14
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "03-seewinkel",
+        "name": "Seewinkel national park and Neusiedler See",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.813,
+            47.751
+          ],
+          [
+            16.762,
+            47.837
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "04-eisenstadt-rust",
+        "name": "Eisenstadt – St. Margarethen quarry – Rust",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.5224,
+            47.8478
+          ],
+          [
+            16.6357,
+            47.8024
+          ],
+          [
+            16.6725,
+            47.8016
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "05-baden-heiligenkreuz-laxenburg",
+        "name": "Heiligenkreuz – Baden – Laxenburg",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.1304,
+            48.055
+          ],
+          [
+            16.23,
+            48.01
+          ],
+          [
+            16.3565,
+            48.0675
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "06-north-vienna",
+        "name": "Kreuzenstein – Klosterneuburg – Kahlenberg",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.30898,
+            48.37914
+          ],
+          [
+            16.3247,
+            48.3083
+          ],
+          [
+            16.3368,
+            48.2755
+          ],
+          [
+            16.08,
+            48.135
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "07-goettweig-grafenegg",
+        "name": "Göttweig – Grafenegg",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            15.6127,
+            48.3678
+          ],
+          [
+            15.7488,
+            48.4304
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "08-schallaburg-st-poelten",
+        "name": "Schallaburg – St. Pölten",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            15.362,
+            48.1909
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "09-thayatal-hardegg",
+        "name": "Thayatal national park – Hardegg Castle",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            15.86,
+            48.84
+          ],
+          [
+            15.8599,
+            48.8542
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "10-semmering",
+        "name": "Semmering Railway and viaduct hike",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            15.8288,
+            47.6358
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "11-forchtenstein",
+        "name": "Forchtenstein Castle and Mattersburg",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.3297,
+            47.7101
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "12-oetschergraben",
+        "name": "Ötschergräben via Mariazellerbahn",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            15.2955,
+            47.821
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "13-rax",
+        "name": "Rax plateau and cable car",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            15.726,
+            47.7191
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "14-schneeberg",
+        "name": "Schneeberg via Puchberg",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            15.805,
+            47.7651
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "15-hohe-wand",
+        "name": "Hohe Wand nature park",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.0584,
+            47.8264
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "16-myrafaelle",
+        "name": "Myrafälle and Pernitz",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            15.9735,
+            47.9135
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "17-vienna-imperial-centre",
+        "name": "Vienna: imperial historic centre",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.3731,
+            48.2085
+          ],
+          [
+            16.3731,
+            48.2085
+          ],
+          [
+            16.3651,
+            48.2065
+          ],
+          [
+            16.3660684,
+            48.2069987
+          ],
+          [
+            16.3657,
+            48.2061
+          ],
+          [
+            16.3666,
+            48.2071
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "18-vienna-museum-quarter",
+        "name": "Vienna: Kunsthistorisches – Naturhistorisches – MuseumsQuartier",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.3615,
+            48.2038
+          ],
+          [
+            16.3597,
+            48.2051
+          ],
+          [
+            16.3596,
+            48.202
+          ],
+          [
+            16.3578,
+            48.2108
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "19-vienna-schoenbrunn",
+        "name": "Vienna: Schönbrunn Palace – zoo",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.3122,
+            48.1845
+          ],
+          [
+            16.30203,
+            48.18379
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "20-vienna-art-south",
+        "name": "Vienna: Albertina – Opera – Karlskirche – Belvedere – Zentralfriedhof",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.36826,
+            48.20464
+          ],
+          [
+            16.3698,
+            48.2027
+          ],
+          [
+            16.3718,
+            48.1982
+          ],
+          [
+            16.3809,
+            48.1916
+          ],
+          [
+            16.4427,
+            48.15
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "route": "21-vienna-prater",
+        "name": "Vienna: Hundertwasserhaus – Prater",
+        "geometry_type": "schematic connectors between ranked sight points, not walking or transit tracks; see route text for actual transport sequence"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            16.3738,
+            48.2082
+          ],
+          [
+            16.394,
+            48.2072
+          ],
+          [
+            16.39979,
+            48.21563
+          ],
+          [
+            16.3966,
+            48.2168
+          ],
+          [
+            16.3738,
+            48.2082
+          ]
+        ]
+      }
+    }
+  ]
+}

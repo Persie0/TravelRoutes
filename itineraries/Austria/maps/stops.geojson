@@ -1,0 +1,1107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3331,
+          48.2281
+        ]
+      },
+      "properties": {
+        "route": "01-wachau",
+        "kind": "sights",
+        "id": "melk-abbey",
+        "name": "Melk Abbey",
+        "rank": 14,
+        "score": 91.1,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/melk-abbey.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5011,
+          48.3897
+        ]
+      },
+      "properties": {
+        "route": "01-wachau",
+        "kind": "sights",
+        "id": "wachau-valley",
+        "name": "Wachau Valley",
+        "rank": 17,
+        "score": 90.8,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/wachau-valley.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5168,
+          48.3957
+        ]
+      },
+      "properties": {
+        "route": "01-wachau",
+        "kind": "sights",
+        "id": "duernstein-castle-ruins",
+        "name": "Dürnstein Castle Ruins",
+        "rank": 123,
+        "score": 76.55,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/duernstein-castle-ruins.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.3316,
+          48.2274
+        ]
+      },
+      "properties": {
+        "route": "01-wachau",
+        "kind": "cities",
+        "id": "melk",
+        "name": "Melk",
+        "rank": 13,
+        "score": 71.6,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/cities/melk.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.5195,
+          48.3952
+        ]
+      },
+      "properties": {
+        "route": "01-wachau",
+        "kind": "cities",
+        "id": "duernstein",
+        "name": "Dürnstein",
+        "rank": 6,
+        "score": 80,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/cities/duernstein.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.602,
+          48.41
+        ]
+      },
+      "properties": {
+        "route": "01-wachau",
+        "kind": "cities",
+        "id": "krems-an-der-donau",
+        "name": "Krems an der Donau",
+        "rank": 21,
+        "score": 70.05,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/cities/krems-an-der-donau.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8572,
+          48.1128
+        ]
+      },
+      "properties": {
+        "route": "02-carnuntum-donau-auen",
+        "kind": "sights",
+        "id": "carnuntum-archaeological-park",
+        "name": "Carnuntum Archaeological Park",
+        "rank": 27,
+        "score": 87.95,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/carnuntum-archaeological-park.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.73,
+          48.14
+        ]
+      },
+      "properties": {
+        "route": "02-carnuntum-donau-auen",
+        "kind": "sights",
+        "id": "donau-auen-national-park",
+        "name": "Donau-Auen National Park",
+        "rank": 42,
+        "score": 86.35,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/donau-auen-national-park.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.813,
+          47.751
+        ]
+      },
+      "properties": {
+        "route": "03-seewinkel",
+        "kind": "sights",
+        "id": "neusiedler-see-seewinkel-national-park",
+        "name": "Neusiedler See–Seewinkel National Park",
+        "rank": 30,
+        "score": 87.75,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/neusiedler-see-seewinkel-national-park.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.762,
+          47.837
+        ]
+      },
+      "properties": {
+        "route": "03-seewinkel",
+        "kind": "sights",
+        "id": "neusiedler-see",
+        "name": "Lake Neusiedl",
+        "rank": 76,
+        "score": 82.65,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/neusiedler-see.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.8437,
+          47.9494
+        ]
+      },
+      "properties": {
+        "route": "03-seewinkel",
+        "kind": "cities",
+        "id": "neusiedl-am-see",
+        "name": "Neusiedl am See",
+        "rank": 43,
+        "score": 63.85,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/cities/neusiedl-am-see.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5224,
+          47.8478
+        ]
+      },
+      "properties": {
+        "route": "04-eisenstadt-rust",
+        "kind": "sights",
+        "id": "esterhazy-palace-eisenstadt",
+        "name": "Esterházy Palace Eisenstadt",
+        "rank": 63,
+        "score": 84.3,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/esterhazy-palace-eisenstadt.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6357,
+          47.8024
+        ]
+      },
+      "properties": {
+        "route": "04-eisenstadt-rust",
+        "kind": "sights",
+        "id": "st-margarethen-quarry",
+        "name": "St. Margarethen Quarry",
+        "rank": 69,
+        "score": 83.1,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/st-margarethen-quarry.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6725,
+          47.8016
+        ]
+      },
+      "properties": {
+        "route": "04-eisenstadt-rust",
+        "kind": "sights",
+        "id": "rust-historic-centre",
+        "name": "Rust Historic Centre",
+        "rank": 124,
+        "score": 76.45,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/rust-historic-centre.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.5233,
+          47.8467
+        ]
+      },
+      "properties": {
+        "route": "04-eisenstadt-rust",
+        "kind": "cities",
+        "id": "eisenstadt",
+        "name": "Eisenstadt",
+        "rank": 40,
+        "score": 65.3,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/cities/eisenstadt.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.6714,
+          47.8028
+        ]
+      },
+      "properties": {
+        "route": "04-eisenstadt-rust",
+        "kind": "cities",
+        "id": "rust",
+        "name": "Rust",
+        "rank": 30,
+        "score": 68.45,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/cities/rust.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1304,
+          48.055
+        ]
+      },
+      "properties": {
+        "route": "05-baden-heiligenkreuz-laxenburg",
+        "kind": "sights",
+        "id": "heiligenkreuz-abbey",
+        "name": "Heiligenkreuz Abbey",
+        "rank": 52,
+        "score": 85.4,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/heiligenkreuz-abbey.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.23,
+          48.01
+        ]
+      },
+      "properties": {
+        "route": "05-baden-heiligenkreuz-laxenburg",
+        "kind": "sights",
+        "id": "baden-spa-ensemble",
+        "name": "Baden bei Wien Historic Spa Ensemble",
+        "rank": 59,
+        "score": 84.5,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/baden-spa-ensemble.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3565,
+          48.0675
+        ]
+      },
+      "properties": {
+        "route": "05-baden-heiligenkreuz-laxenburg",
+        "kind": "sights",
+        "id": "laxenburg-castle-park",
+        "name": "Laxenburg Castle Park",
+        "rank": 72,
+        "score": 82.8,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/laxenburg-castle-park.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.2309,
+          48.0065
+        ]
+      },
+      "properties": {
+        "route": "05-baden-heiligenkreuz-laxenburg",
+        "kind": "cities",
+        "id": "baden-bei-wien",
+        "name": "Baden bei Wien",
+        "rank": 22,
+        "score": 69.9,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/cities/baden-bei-wien.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.30898,
+          48.37914
+        ]
+      },
+      "properties": {
+        "route": "06-north-vienna",
+        "kind": "sights",
+        "id": "burg-kreuzenstein",
+        "name": "Burg Kreuzenstein Historic Castle Museum and Armoury",
+        "rank": 53,
+        "score": 85.3,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/burg-kreuzenstein.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3247,
+          48.3083
+        ]
+      },
+      "properties": {
+        "route": "06-north-vienna",
+        "kind": "sights",
+        "id": "klosterneuburg-abbey",
+        "name": "Klosterneuburg Abbey",
+        "rank": 50,
+        "score": 85.5,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/klosterneuburg-abbey.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3368,
+          48.2755
+        ]
+      },
+      "properties": {
+        "route": "06-north-vienna",
+        "kind": "sights",
+        "id": "kahlenberg",
+        "name": "Kahlenberg",
+        "rank": 146,
+        "score": 70.8,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/kahlenberg.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.08,
+          48.135
+        ]
+      },
+      "properties": {
+        "route": "06-north-vienna",
+        "kind": "sights",
+        "id": "wienerwald-biosphere-reserve",
+        "name": "Vienna Woods Biosphere Reserve",
+        "rank": 106,
+        "score": 78.5,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/wienerwald-biosphere-reserve.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6127,
+          48.3678
+        ]
+      },
+      "properties": {
+        "route": "07-goettweig-grafenegg",
+        "kind": "sights",
+        "id": "goettweig-abbey",
+        "name": "Göttweig Abbey",
+        "rank": 56,
+        "score": 85.2,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/goettweig-abbey.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.7488,
+          48.4304
+        ]
+      },
+      "properties": {
+        "route": "07-goettweig-grafenegg",
+        "kind": "sights",
+        "id": "grafenegg-castle",
+        "name": "Grafenegg Castle",
+        "rank": 111,
+        "score": 78.05,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/grafenegg-castle.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.362,
+          48.1909
+        ]
+      },
+      "properties": {
+        "route": "08-schallaburg-st-poelten",
+        "kind": "sights",
+        "id": "schallaburg-castle",
+        "name": "Schallaburg Castle",
+        "rank": 71,
+        "score": 83,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/schallaburg-castle.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.6256,
+          48.2047
+        ]
+      },
+      "properties": {
+        "route": "08-schallaburg-st-poelten",
+        "kind": "cities",
+        "id": "st-poelten",
+        "name": "St. Pölten",
+        "rank": 45,
+        "score": 58.9,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/cities/st-poelten.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.86,
+          48.84
+        ]
+      },
+      "properties": {
+        "route": "09-thayatal-hardegg",
+        "kind": "sights",
+        "id": "thayatal-national-park",
+        "name": "Thayatal National Park",
+        "rank": 68,
+        "score": 83.25,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/thayatal-national-park.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8599,
+          48.8542
+        ]
+      },
+      "properties": {
+        "route": "09-thayatal-hardegg",
+        "kind": "sights",
+        "id": "hardegg-castle",
+        "name": "Hardegg Castle",
+        "rank": 122,
+        "score": 76.6,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/hardegg-castle.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.8288,
+          47.6358
+        ]
+      },
+      "properties": {
+        "route": "10-semmering",
+        "kind": "sights",
+        "id": "semmering-railway",
+        "name": "Semmering Railway",
+        "rank": 40,
+        "score": 86.8,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/semmering-railway.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3297,
+          47.7101
+        ]
+      },
+      "properties": {
+        "route": "11-forchtenstein",
+        "kind": "sights",
+        "id": "forchtenstein-castle",
+        "name": "Forchtenstein Castle",
+        "rank": 79,
+        "score": 82.2,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/forchtenstein-castle.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2955,
+          47.821
+        ]
+      },
+      "properties": {
+        "route": "12-oetschergraben",
+        "kind": "sights",
+        "id": "oetschergraben",
+        "name": "Ötschergräben",
+        "rank": 93,
+        "score": 80.25,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/oetschergraben.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.726,
+          47.7191
+        ]
+      },
+      "properties": {
+        "route": "13-rax",
+        "kind": "sights",
+        "id": "rax-mountain",
+        "name": "Rax Mountain",
+        "rank": 102,
+        "score": 79.05,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/rax-mountain.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.805,
+          47.7651
+        ]
+      },
+      "properties": {
+        "route": "14-schneeberg",
+        "kind": "sights",
+        "id": "schneeberg",
+        "name": "Schneeberg",
+        "rank": 105,
+        "score": 78.6,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/schneeberg.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.0584,
+          47.8264
+        ]
+      },
+      "properties": {
+        "route": "15-hohe-wand",
+        "kind": "sights",
+        "id": "hohe-wand-nature-park",
+        "name": "Hohe Wand Nature Park",
+        "rank": 140,
+        "score": 73.7,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/hohe-wand-nature-park.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.9735,
+          47.9135
+        ]
+      },
+      "properties": {
+        "route": "16-myrafaelle",
+        "kind": "sights",
+        "id": "myra-waterfalls",
+        "name": "Myra Waterfalls",
+        "rank": 148,
+        "score": 70,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/myra-waterfalls.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3731,
+          48.2085
+        ]
+      },
+      "properties": {
+        "route": "17-vienna-imperial-centre",
+        "kind": "sights",
+        "id": "vienna-historic-centre",
+        "name": "Historic Centre of Vienna",
+        "rank": 1,
+        "score": 94.8,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/vienna-historic-centre.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3731,
+          48.2085
+        ]
+      },
+      "properties": {
+        "route": "17-vienna-imperial-centre",
+        "kind": "sights",
+        "id": "st-stephens-cathedral",
+        "name": "St. Stephen's Cathedral",
+        "rank": 11,
+        "score": 91.35,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/st-stephens-cathedral.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3651,
+          48.2065
+        ]
+      },
+      "properties": {
+        "route": "17-vienna-imperial-centre",
+        "kind": "sights",
+        "id": "hofburg-palace",
+        "name": "Hofburg Palace",
+        "rank": 3,
+        "score": 93.9,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/hofburg-palace.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3660684,
+          48.2069987
+        ]
+      },
+      "properties": {
+        "route": "17-vienna-imperial-centre",
+        "kind": "sights",
+        "id": "imperial-treasury-vienna",
+        "name": "Imperial Treasury Vienna Habsburg and Holy Roman Regalia",
+        "rank": 9,
+        "score": 91.7,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/imperial-treasury-vienna.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3657,
+          48.2061
+        ]
+      },
+      "properties": {
+        "route": "17-vienna-imperial-centre",
+        "kind": "sights",
+        "id": "austrian-national-library-state-hall",
+        "name": "Austrian National Library State Hall",
+        "rank": 39,
+        "score": 86.9,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/austrian-national-library-state-hall.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3666,
+          48.2071
+        ]
+      },
+      "properties": {
+        "route": "17-vienna-imperial-centre",
+        "kind": "sights",
+        "id": "spanish-riding-school",
+        "name": "Spanish Riding School",
+        "rank": 35,
+        "score": 87.2,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/spanish-riding-school.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3738,
+          48.2082
+        ]
+      },
+      "properties": {
+        "route": "17-vienna-imperial-centre",
+        "kind": "cities",
+        "id": "vienna",
+        "name": "Vienna",
+        "rank": 1,
+        "score": 92.3,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/cities/vienna.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3615,
+          48.2038
+        ]
+      },
+      "properties": {
+        "route": "18-vienna-museum-quarter",
+        "kind": "sights",
+        "id": "kunsthistorisches-museum",
+        "name": "Kunsthistorisches Museum",
+        "rank": 3,
+        "score": 93.9,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/kunsthistorisches-museum.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3597,
+          48.2051
+        ]
+      },
+      "properties": {
+        "route": "18-vienna-museum-quarter",
+        "kind": "sights",
+        "id": "natural-history-museum-vienna",
+        "name": "Natural History Museum Vienna",
+        "rank": 24,
+        "score": 88.45,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/natural-history-museum-vienna.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3596,
+          48.202
+        ]
+      },
+      "properties": {
+        "route": "18-vienna-museum-quarter",
+        "kind": "sights",
+        "id": "museumsquartier",
+        "name": "MuseumsQuartier",
+        "rank": 42,
+        "score": 86.35,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/museumsquartier.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3578,
+          48.2108
+        ]
+      },
+      "properties": {
+        "route": "18-vienna-museum-quarter",
+        "kind": "sights",
+        "id": "vienna-city-hall",
+        "name": "Vienna City Hall",
+        "rank": 99,
+        "score": 79.3,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/vienna-city-hall.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3122,
+          48.1845
+        ]
+      },
+      "properties": {
+        "route": "19-vienna-schoenbrunn",
+        "kind": "sights",
+        "id": "schoenbrunn-palace",
+        "name": "Schönbrunn Palace",
+        "rank": 2,
+        "score": 94.2,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/schoenbrunn-palace.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.30203,
+          48.18379
+        ]
+      },
+      "properties": {
+        "route": "19-vienna-schoenbrunn",
+        "kind": "sights",
+        "id": "tiergarten-schonbrunn",
+        "name": "Tiergarten Schönbrunn Vienna Zoo",
+        "rank": 12,
+        "score": 91.3,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/tiergarten-schonbrunn.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.36826,
+          48.20464
+        ]
+      },
+      "properties": {
+        "route": "20-vienna-art-south",
+        "kind": "sights",
+        "id": "albertina-museum",
+        "name": "Albertina Museum",
+        "rank": 18,
+        "score": 90.45,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/albertina-museum.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3698,
+          48.2027
+        ]
+      },
+      "properties": {
+        "route": "20-vienna-art-south",
+        "kind": "sights",
+        "id": "vienna-state-opera",
+        "name": "Vienna State Opera",
+        "rank": 15,
+        "score": 90.95,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/vienna-state-opera.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3718,
+          48.1982
+        ]
+      },
+      "properties": {
+        "route": "20-vienna-art-south",
+        "kind": "sights",
+        "id": "karlskirche",
+        "name": "Karlskirche",
+        "rank": 54,
+        "score": 85.25,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/karlskirche.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3809,
+          48.1916
+        ]
+      },
+      "properties": {
+        "route": "20-vienna-art-south",
+        "kind": "sights",
+        "id": "belvedere-palace",
+        "name": "Belvedere Palace",
+        "rank": 15,
+        "score": 90.95,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/belvedere-palace.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.4427,
+          48.15
+        ]
+      },
+      "properties": {
+        "route": "20-vienna-art-south",
+        "kind": "sights",
+        "id": "central-cemetery-vienna",
+        "name": "Vienna Central Cemetery",
+        "rank": 83,
+        "score": 81.35,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/central-cemetery-vienna.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.394,
+          48.2072
+        ]
+      },
+      "properties": {
+        "route": "21-vienna-prater",
+        "kind": "sights",
+        "id": "hundertwasserhaus",
+        "name": "Hundertwasserhaus",
+        "rank": 90,
+        "score": 80.8,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/hundertwasserhaus.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.39979,
+          48.21563
+        ]
+      },
+      "properties": {
+        "route": "21-vienna-prater",
+        "kind": "sights",
+        "id": "wurstelprater-amusement-park",
+        "name": "Wurstelprater Vienna Historic Amusement Park",
+        "rank": 41,
+        "score": 86.7,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/wurstelprater-amusement-park.yaml"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.3966,
+          48.2168
+        ]
+      },
+      "properties": {
+        "route": "21-vienna-prater",
+        "kind": "sights",
+        "id": "prater-giant-ferris-wheel",
+        "name": "Vienna Giant Ferris Wheel",
+        "rank": 81,
+        "score": 81.55,
+        "source": "https://github.com/Persie0/TopTravelList/blob/main/countries/AT/sights/prater-giant-ferris-wheel.yaml"
+      }
+    }
+  ]
+}
