@@ -3,7 +3,7 @@
 **Actual trip: 27 December 2026 – 3 January 2027.** Six full days, six hotel nights. Budget direct flights €121.88 basic from the supplied screenshots. Rental car for five days after Palermo; no bookings made.
 
 ## Recommended dated loop
-Palermo → Monreale (local return) → Agrigento → Villa Romana del Casale → Syracuse/Ortigia → Catania → Etna south → Taormina → Cefalù → Palermo Airport. Optional Noto if time. Estimated 700–850 km with detours.
+Palermo Airport → Palermo → Monreale (local return) → Agrigento → Villa Romana del Casale → Syracuse/Ortigia → Catania → Etna south → Taormina → Cefalù → Palermo Airport. Optional Noto if time. Estimated 700–850 km with detours.
 
 ![New Year road trip](maps/map-dated-route.svg)
 

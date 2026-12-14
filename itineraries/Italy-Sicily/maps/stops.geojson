@@ -224,6 +224,22 @@
           38.03856
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "airport",
+        "name": "Palermo Airport (PMO)",
+        "label": "PMO airport",
+        "source": "https://en.wikipedia.org/wiki/Palermo_Airport (published AIP reference point)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.09944,
+          38.18194
+        ]
+      }
     }
   ]
 }

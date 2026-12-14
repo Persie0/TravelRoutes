@@ -4,6 +4,28 @@
     {
       "type": "Feature",
       "properties": {
+        "from": "airport",
+        "to": "p",
+        "mode": "bus",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.09944,
+            38.18194
+          ],
+          [
+            13.366667,
+            38.116667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "from": "p",
         "to": "m",
         "mode": "bus",
@@ -203,7 +225,7 @@
       "type": "Feature",
       "properties": {
         "from": "l",
-        "to": "p",
+        "to": "airport",
         "mode": "road",
         "geometry_kind": "straight planning connector"
       },
@@ -215,8 +237,8 @@
             38.03856
           ],
           [
-            13.366667,
-            38.116667
+            13.09944,
+            38.18194
           ]
         ]
       }

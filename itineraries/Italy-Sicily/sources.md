@@ -38,3 +38,5 @@ Research snapshot: 14 December 2026. Flights are user-provided screenshots, not 
 - [Ryanair](https://www.ryanair.com/) — return screenshot.
 
 Visual references: UNESCO pages above have galleries; [Visit Sicily](https://www.visitsicily.info/) has destination photographs. Map coastline: GSHHG/GSHHS via Basemap intermediate resolution, simplified 0.025°; [data](https://www.soest.hawaii.edu/pwessel/gshhg/). No generated geography.
+
+- [Palermo Airport reference coordinates](https://en.wikipedia.org/wiki/Palermo_Airport) — airport pin.
