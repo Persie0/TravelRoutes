@@ -1,0 +1,225 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "p",
+        "to": "m",
+        "mode": "bus",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.366667,
+            38.116667
+          ],
+          [
+            13.292067,
+            38.081858
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "m",
+        "to": "p",
+        "mode": "bus",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.292067,
+            38.081858
+          ],
+          [
+            13.366667,
+            38.116667
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "p",
+        "to": "a",
+        "mode": "road",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.366667,
+            38.116667
+          ],
+          [
+            13.5993,
+            37.2908
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "a",
+        "to": "v",
+        "mode": "road",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            13.5993,
+            37.2908
+          ],
+          [
+            14.33486,
+            37.36494
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "v",
+        "to": "y",
+        "mode": "road",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            14.33486,
+            37.36494
+          ],
+          [
+            15.2866,
+            37.0755
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "y",
+        "to": "c",
+        "mode": "road",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2866,
+            37.0755
+          ],
+          [
+            15.083,
+            37.5079
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "c",
+        "to": "f",
+        "mode": "road",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.083,
+            37.5079
+          ],
+          [
+            14.9984,
+            37.7006
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "f",
+        "to": "o",
+        "mode": "road",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            14.9984,
+            37.7006
+          ],
+          [
+            15.2875,
+            37.8522
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "o",
+        "to": "l",
+        "mode": "road",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            15.2875,
+            37.8522
+          ],
+          [
+            14.02285,
+            38.03856
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "from": "l",
+        "to": "p",
+        "mode": "road",
+        "geometry_kind": "straight planning connector"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            14.02285,
+            38.03856
+          ],
+          [
+            13.366667,
+            38.116667
+          ]
+        ]
+      }
+    }
+  ]
+}

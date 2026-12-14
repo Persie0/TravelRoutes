@@ -1,0 +1,229 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "p",
+        "name": "Palermo",
+        "label": "Palermo",
+        "source": "Wikivoyage Sicily city pin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.366667,
+          38.116667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "m",
+        "name": "Monreale",
+        "label": "Monreale",
+        "source": "Wikipedia Monreale Cathedral"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.292067,
+          38.081858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "s",
+        "name": "Segesta",
+        "label": "Segesta",
+        "source": "Hotel Centrale Segesta GPS"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.835775,
+          37.941617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "t",
+        "name": "Trapani",
+        "label": "Trapani",
+        "source": "Wikivoyage Sicily city pin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.51,
+          38.014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "e",
+        "name": "Erice",
+        "label": "Erice",
+        "source": "latlong.info"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.58778,
+          38.03785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "a",
+        "name": "Valley of Temples",
+        "label": "Valley of Temples",
+        "source": "Wikivoyage Sicily site pin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.5993,
+          37.2908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "v",
+        "name": "Villa Romana",
+        "label": "Villa Romana",
+        "source": "Mapcarta archaeological site"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.33486,
+          37.36494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "r",
+        "name": "Ragusa",
+        "label": "Ragusa",
+        "source": "Wikivoyage city pin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.7333,
+          36.9167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "n",
+        "name": "Noto",
+        "label": "Noto",
+        "source": "latlong.info"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.06977,
+          36.89244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "y",
+        "name": "Syracuse",
+        "label": "Syracuse",
+        "source": "Wikivoyage city pin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2866,
+          37.0755
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "c",
+        "name": "Catania",
+        "label": "Catania",
+        "source": "Wikivoyage city pin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.083,
+          37.5079
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "f",
+        "name": "Etna south",
+        "label": "Etna south",
+        "source": "Sentieri Siciliani Rifugio Sapienza"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.9984,
+          37.7006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "o",
+        "name": "Taormina",
+        "label": "Taormina",
+        "source": "Wikivoyage city pin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.2875,
+          37.8522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "l",
+        "name": "Cefalù",
+        "label": "Cefalù",
+        "source": "Geodatos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.02285,
+          38.03856
+        ]
+      }
+    }
+  ]
+}
