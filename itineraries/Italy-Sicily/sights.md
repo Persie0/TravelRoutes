@@ -30,3 +30,5 @@ Scores are editorial estimates (value and uniqueness 1–10); time is minimum us
 | Agrigento | Selinunte archaeological park | B | 8 | 9 | 3 | medium | long-trip day outing |
 
 Official heritage and images: [sources](sources.md). Outdoor sites can close for rain, safety or holiday schedules. Etna is conditional; check the current local orders and cableway operation. No promise of unrestricted summit access.
+
+[See photographs of all S/A sights and Scala dei Turchi](photo-guide.md).

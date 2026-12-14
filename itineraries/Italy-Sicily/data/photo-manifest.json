@@ -1,0 +1,138 @@
+[
+  {
+    "name": "Palatine Chapel",
+    "file": "Palermo - Mosaics of Palatine Chapel.jpg",
+    "tier": "S",
+    "date": "28 Dec",
+    "source": "https://commons.wikimedia.org/wiki/File:Palermo_-_Mosaics_of_Palatine_Chapel.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Palermo_-_Mosaics_of_Palatine_Chapel.jpg?width=960"
+  },
+  {
+    "name": "Palermo Cathedral",
+    "file": "Palermo Cathedral Facade.jpg",
+    "tier": "A",
+    "date": "28 Dec",
+    "source": "https://commons.wikimedia.org/wiki/File:Palermo_Cathedral_Facade.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Palermo_Cathedral_Facade.jpg?width=960"
+  },
+  {
+    "name": "Ballarò Market",
+    "file": "Ballarò Palermo.JPG",
+    "tier": "A",
+    "date": "28 Dec",
+    "source": "https://commons.wikimedia.org/wiki/File:Ballar%C3%B2_Palermo.JPG",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ballar%C3%B2_Palermo.JPG?width=960"
+  },
+  {
+    "name": "Monreale Cathedral",
+    "file": "Il duomo di Monreale (Gravina) 04.jpg",
+    "tier": "S",
+    "date": "28 Dec",
+    "source": "https://commons.wikimedia.org/wiki/File:Il_duomo_di_Monreale_(Gravina)_04.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Il_duomo_di_Monreale_(Gravina)_04.jpg?width=960"
+  },
+  {
+    "name": "Valley of the Temples",
+    "file": "Tempio della Concordia, Valle dei Templi, Agrigento, Sicilia, Italia 2024.jpg",
+    "tier": "S",
+    "date": "29 Dec",
+    "source": "https://commons.wikimedia.org/wiki/File:Tempio_della_Concordia%2C_Valle_dei_Templi%2C_Agrigento%2C_Sicilia%2C_Italia_2024.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tempio_della_Concordia%2C_Valle_dei_Templi%2C_Agrigento%2C_Sicilia%2C_Italia_2024.jpg?width=960"
+  },
+  {
+    "name": "Scala dei Turchi",
+    "file": "ScalaDeiTurchi.JPG",
+    "tier": "B",
+    "date": "29 Dec · optional",
+    "source": "https://commons.wikimedia.org/wiki/File:ScalaDeiTurchi.JPG",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/ScalaDeiTurchi.JPG?width=960"
+  },
+  {
+    "name": "Villa Romana del Casale",
+    "file": "Villa Romana Del Casale Bikini All Girls.jpg",
+    "tier": "S",
+    "date": "30 Dec",
+    "source": "https://commons.wikimedia.org/wiki/File:Villa_Romana_Del_Casale_Bikini_All_Girls.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Villa_Romana_Del_Casale_Bikini_All_Girls.jpg?width=960"
+  },
+  {
+    "name": "Ortigia",
+    "file": "Ortigia Piazza Duomo.jpg",
+    "tier": "S",
+    "date": "30 Dec",
+    "source": "https://commons.wikimedia.org/wiki/File:Ortigia_Piazza_Duomo.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ortigia_Piazza_Duomo.jpg?width=960"
+  },
+  {
+    "name": "Neapolis Greek Theatre",
+    "file": "The Greek theatre of Syracuse, Sicily.jpg",
+    "tier": "A",
+    "date": "31 Dec",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Greek_theatre_of_Syracuse%2C_Sicily.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Greek_theatre_of_Syracuse%2C_Sicily.jpg?width=960"
+  },
+  {
+    "name": "Noto Cathedral",
+    "file": "Cathedral of San Nicolò, Noto, Sicily.jpg",
+    "tier": "A",
+    "date": "31 Dec · optional",
+    "source": "https://commons.wikimedia.org/wiki/File:Cathedral_of_San_Nicol%C3%B2%2C_Noto%2C_Sicily.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cathedral_of_San_Nicol%C3%B2%2C_Noto%2C_Sicily.jpg?width=960"
+  },
+  {
+    "name": "Catania Piazza Duomo",
+    "file": "Catania - Piazza Duomo - 1.jpg",
+    "tier": "A",
+    "date": "31 Dec",
+    "source": "https://commons.wikimedia.org/wiki/File:Catania_-_Piazza_Duomo_-_1.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Catania_-_Piazza_Duomo_-_1.jpg?width=960"
+  },
+  {
+    "name": "Etna – Silvestri Craters",
+    "file": "Etna - Crateri Silvestri.jpg",
+    "tier": "S",
+    "date": "1 Jan · conditional",
+    "source": "https://commons.wikimedia.org/wiki/File:Etna_-_Crateri_Silvestri.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Etna_-_Crateri_Silvestri.jpg?width=960"
+  },
+  {
+    "name": "Taormina Greek Theatre",
+    "file": "Taormina View from the Greek Theater.jpg",
+    "tier": "S",
+    "date": "1 Jan · conditional",
+    "source": "https://commons.wikimedia.org/wiki/File:Taormina_View_from_the_Greek_Theater.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Taormina_View_from_the_Greek_Theater.jpg?width=960"
+  },
+  {
+    "name": "Cefalù",
+    "file": "Cefalu panorama.jpg",
+    "tier": "A",
+    "date": "2 Jan",
+    "source": "https://commons.wikimedia.org/wiki/File:Cefalu_panorama.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cefalu_panorama.jpg?width=960"
+  },
+  {
+    "name": "Segesta",
+    "file": "Doric temple at Segesta.jpg",
+    "tier": "A",
+    "date": "Longer route only",
+    "source": "https://commons.wikimedia.org/wiki/File:Doric_temple_at_Segesta.jpg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Doric_temple_at_Segesta.jpg?width=960"
+  },
+  {
+    "name": "Erice",
+    "file": "Erice - Castello di Venere.jpeg",
+    "tier": "A",
+    "date": "Longer route only",
+    "source": "https://commons.wikimedia.org/wiki/File:Erice_-_Castello_di_Venere.jpeg",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Erice_-_Castello_di_Venere.jpeg?width=960"
+  },
+  {
+    "name": "Ragusa Ibla",
+    "file": "Panorama Ragusa Ibla.JPG",
+    "tier": "A",
+    "date": "Longer route only",
+    "source": "https://commons.wikimedia.org/wiki/File:Panorama_Ragusa_Ibla.JPG",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Panorama_Ragusa_Ibla.JPG?width=960"
+  }
+]

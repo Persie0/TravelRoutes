@@ -21,3 +21,6 @@ Best months May and September; April/October shoulder value. Winter culture work
 [Booking](booking-example-2026-12.md) · [Flights](flights.md) · [Transport](transport-and-route-optimization.md) · [Sights](sights.md) · [Weather](weather-and-timing.md) · [Variants](optional-variants.md) · [Sources](sources.md) · [Sight data](data/sights.csv)
 
 Maps: [full SVG](maps/map-full-route.svg), [60:40 SVG](maps/map-60-40-route.svg), [dated SVG](maps/map-dated-route.svg), [map method](maps/README-map-method.md). Main route planning connectors are not turn-by-turn road geometry.
+
+## Visual guide
+[Photo gallery of all S/A sights and Scala dei Turchi](photo-guide.md) · [Photo deck build workflow](https://github.com/Persie0/TravelRoutes/actions/workflows/sicily-presentation.yml).
